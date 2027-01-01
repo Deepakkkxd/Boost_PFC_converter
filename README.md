@@ -61,7 +61,8 @@ To operate in Continuous Conduction Mode (CCM) and deliberately test real-world 
 
 ## Schematic Diagram
 
-![Schematic Diagram](docs/schematic.png)
+![Schematic Diagram]<img width="1157" height="586" alt="image" src="https://github.com/user-attachments/assets/998fd801-4b70-4191-88da-84351efe1dae" />
+
 
 ## Bill of Materials (BOM)
 
